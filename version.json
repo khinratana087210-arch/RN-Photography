@@ -1,12 +1,12 @@
 {
-  "latest_version": "5.1.5",
+  "latest_version": "5.1.6 Pro",
   "release_date": "02/12/2026",
-  "title": "RN Photography v5.1.5 Gemini Web 1-Click Launch & Browser Fix",
-  "changelog": "• កែលម្អ Gemini Web 4K: បន្ថែមប៊ូតុង 🚀 បើក Gemini ភ្លាមៗលើ Preset នីមួយៗ (មិនឱ្យច្រឡំជាមួយ 📋 Copy តែអក្សរទៀតទេ!)\n• បង្កើនភាពប្រាកដនៃការបើក Browser: បើក Chrome/Edge/Default Browser ស្វ័យប្រវត្តិ 100% ទោះបីចុចពេលគ្មានរូបលើ Canvas ឬបិទ Auto Paste ក៏ដោយ\n• បង្ហាញ Cursor រូបដៃលើផ្ទាំង Preset ទាំងមូល និងការពារបញ្ហា Clipboard",
+  "title": "RN Photography v5.1.6 Pro",
+  "changelog": "• ជួសជុលបន្ទប់បំពាក់អាវធំ (Wardrobe Fitting Studio): បង្ហាញរូប & អាវភ្លាមៗ អាច Zoom, អូសអាវ, លុប/Liquify អាវ និង Undo/Redo បាន 100%\n• សម្រួល UI ឱ្យកាន់តែស្អាត និងស្រាលរហ័ស៖ ដក Rotate & Angle, Retouch Studio និង Studio Light ចេញ\n• ដំណើរការ Gemini Web 4K 1-Click & Auto-Update ក្នុងកម្មវិធី 100%",
   "mandatory": false,
   "patch_url": "",
   "auto_patch_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/photo_maker.pyc",
   "presets_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/Gemini_Presets.zip",
   "skinfiner_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/SkinFiner.zip",
-  "setup_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/RN_Photography_v5.1.5_Update.exe"
+  "setup_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/RN_Photography_v5.1.6_Pro_Update.exe"
 }
