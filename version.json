@@ -1,12 +1,12 @@
 {
-  "latest_version": "5.1.4",
-  "release_date": "28/11/2026",
-  "title": "RN Photography v5.1.4 Ultra-Smooth 60FPS & Solid Photo Glass UI",
-  "changelog": "• កែលម្អ 🪟 Glass UI: រក្សាទុកផ្ទាំងជុំវិញបែបកញ្ចក់ថ្លា ចំណែកឯរូបភាពកាត់តកណ្ដាល (Canvas) គឺច្បាស់រឹង 100% មិនថ្លាចូលផ្ទៃ Desktop ពីក្រោយទៀតទេ!\n• បង្កើនល្បឿន Smooth ខ្លាំង (60+ FPS): កាត់បន្ថយភាពទាក់ៗទាំង Scroll Sidebar, Zoom រូបធំៗ (លឿនជាងមុន 18x ដោយ OpenCV) និងផ្ដាច់ DWM Acrylic Lag\n• ដំណើរការ ⚡ Auto-Update ក្នុងកម្មវិធី 100%",
+  "latest_version": "5.1.5",
+  "release_date": "02/12/2026",
+  "title": "RN Photography v5.1.5 Gemini Web 1-Click Launch & Browser Fix",
+  "changelog": "• កែលម្អ Gemini Web 4K: បន្ថែមប៊ូតុង 🚀 បើក Gemini ភ្លាមៗលើ Preset នីមួយៗ (មិនឱ្យច្រឡំជាមួយ 📋 Copy តែអក្សរទៀតទេ!)\n• បង្កើនភាពប្រាកដនៃការបើក Browser: បើក Chrome/Edge/Default Browser ស្វ័យប្រវត្តិ 100% ទោះបីចុចពេលគ្មានរូបលើ Canvas ឬបិទ Auto Paste ក៏ដោយ\n• បង្ហាញ Cursor រូបដៃលើផ្ទាំង Preset ទាំងមូល និងការពារបញ្ហា Clipboard",
   "mandatory": false,
   "patch_url": "",
   "auto_patch_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/photo_maker.pyc",
   "presets_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/Gemini_Presets.zip",
   "skinfiner_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/SkinFiner.zip",
-  "setup_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/RN_Photography_v5.1.4_Update.exe"
+  "setup_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/RN_Photography_v5.1.5_Update.exe"
 }
