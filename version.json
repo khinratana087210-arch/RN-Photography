@@ -1,12 +1,12 @@
 {
-  "latest_version": "5.1.6 Pro",
-  "release_date": "02/12/2026",
-  "title": "RN Photography v5.1.6 Pro",
-  "changelog": "• ជួសជុលបន្ទប់បំពាក់អាវធំ (Wardrobe Fitting Studio): បង្ហាញរូប & អាវភ្លាមៗ អាច Zoom, អូសអាវ, លុប/Liquify អាវ និង Undo/Redo បាន 100%\n• សម្រួល UI ឱ្យកាន់តែស្អាត និងស្រាលរហ័ស៖ ដក Rotate & Angle, Retouch Studio និង Studio Light ចេញ\n• ដំណើរការ Gemini Web 4K 1-Click & Auto-Update ក្នុងកម្មវិធី 100%",
+  "latest_version": "5.1.7 Pro",
+  "release_date": "04/12/2026",
+  "title": "RN Photography v5.1.7 Pro Quick Rotate & Wardrobe Fix",
+  "changelog": "• បន្ថែមមុខងារ Rotate រូបផ្ដេករហ័ស 1-Click (↺ 90° ឆ្វេង, ↻ 90° ស្ដាំ, ⇄ ត្រឡប់) ក្នុងផ្ទាំងកាត់ទំហំ និងផ្ទាំង Crop 3x4 / 4x6 / Manual\n• ជួសជុលបន្ទប់បំពាក់អាវធំ (Wardrobe Fitting Studio) ឱ្យដំណើរការ 100%\n• សម្រួល UI ស្រាលរហ័ស & Auto-Update ក្នុងកម្មវិធី",
   "mandatory": false,
   "patch_url": "",
   "auto_patch_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/photo_maker.pyc",
   "presets_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/Gemini_Presets.zip",
   "skinfiner_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/SkinFiner.zip",
-  "setup_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/RN_Photography_v5.1.6_Pro_Update.exe"
+  "setup_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/RN_Photography_v5.1.7_Pro_Update.exe"
 }
