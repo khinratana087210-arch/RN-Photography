@@ -1,12 +1,12 @@
 {
-  "latest_version": "5.1.9 Pro",
-  "release_date": "04/12/2026",
-  "title": "RN Photography v5.1.9 Pro Zero-Clutter Gemini & Security",
-  "changelog": "• កែលម្អ Gemini Web 4K ឱ្យមិនពេញម៉ាស៊ីន (PC): បន្ថែម Auto-Import ពី Clipboard (គ្រាន់តែ Right-Click 'Copy image' រូបចូល Canvas ភ្លាមៗដោយមិនបាច់ Download) និងលុបឯកសារ Downloads ចេញដោយស្វ័យប្រវត្តិក្រោយទាញយកចូលរួច!\n• ពង្រឹងសុវត្ថិភាព Protected Bytecode, Multi-Store Clock Rollback & Network Date + បន្ថែមមុខងារ Rotate រូបផ្ដេក 1-Click\n• រក្សា License ចាស់របស់អតិថិជនទាំងអស់ ១០០%",
+  "latest_version": "6.0.0 Pro",
+  "release_date": "06/12/2026",
+  "title": "RN Photography v6.0.0 Pro AI Face Studio Edition",
+  "changelog": "• បន្ថែមមុខងារ 🎭 AI Face Studio (កែមុខ & តុបតែង PRO) ដូច RN Studio 100% ដំណើរការ Offline លើម៉ាស៊ីនផ្ទាល់៖\n  1. លុបស្នាមជាំ មុន ប្រជ្រុយ កាត់បន្ថយខ្លាញ់ + ជក់ AI (LaMa)\n  2. យករង្វង់ខ្មៅក្រោមភ្នែក ស្នាមញញឹម ជ្រួញភ្នែក/ថ្ងាស/ក & ចង្កាពីរជាន់\n  3. លៃតម្រូវស្បែក (Smooth ប្រេកង់ខ្ពស់-ទាប, ស, ភ្លឺថ្លា, ផ្កាឈូក, ស្មើពណ៌មុខ & ក)\n  4. កែទម្រង់មុខ 3D (បង្រួមមុខ, V-Line, ថ្គាម, ថ្ពាល់, ភ្នែក, ចិញ្ចើម, ច្រមុះ, មាត់ & ស្នាមញញឹម)\n  5. ធ្វើឱ្យធ្មេញស, បង្កើនពន្លឺភ្នែក 3D, កំពូលសក់/ជើងសក់/សក់រញ៉េរញ៉ៃ & សម្រកក\n  6. តុបតែងមុខ (Highlight/Shadow 3D, ក្រែមបបូរមាត់, ម្សៅថ្ពាល់, ចិញ្ចើម & ត្របកភ្នែក)\n• រក្សា License ចាស់របស់អតិថិជនទាំងអស់ ១០០%",
   "mandatory": false,
   "patch_url": "",
   "auto_patch_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/photo_maker.pyc",
   "presets_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/Gemini_Presets.zip",
   "skinfiner_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/SkinFiner.zip",
-  "setup_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/RN_Photography_v5.1.9_Pro_Update.exe"
+  "setup_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/RN_Photography_v6.0.0_Pro_Update.exe"
 }
