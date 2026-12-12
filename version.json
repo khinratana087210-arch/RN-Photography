@@ -1,12 +1,12 @@
 {
-  "latest_version": "6.0.2 Pro",
-  "release_date": "07/12/2026",
-  "title": "RN Photography v6.0.2 Pro AI Face Studio & Puppet Warp Edition",
-  "changelog": "• ជួសជុល v6.0.2 Pro៖ ដោះស្រាយបញ្ហា Apply Puppet Warp លើរូបខ្នាតធំក្រោយប្ដូរផ្ទៃខាងក្រោយ (shape broadcast 3D alpha) និងការពារកុំឱ្យធ្លុះផ្ទៃខាងក្រោយ\n• កែលម្អ Select Subject ជាខ្សែ Marching Ants ស-ខ្មៅរត់ដូច Photoshop (eps លម្អិតគែមសក់/ត្រចៀក) និងដោះ Selection បានទាំង ៤ របៀប (Toggle, Ctrl+D, Esc, Click ក្រៅតួអង្គ & Right-Click)\n• បន្ថែមមុខងារ 📌 Select Subject + Right-Click Puppet Warp (ដូច Photoshop 100%)៖ កំណត់ Subject មនុស្សដោយ AI និងសារ៉េជំហរ ស្មា ក ក្បាល & ដងខ្លួនជាមួយ Mesh ត្រីកោណ ARAP\n• បន្ថែមមុខងារ 🎭 AI Face Studio (កែមុខ & តុបតែង PRO) ដូច RN Studio 100% ដំណើរការ Offline លើម៉ាស៊ីនផ្ទាល់ (លុបស្នាមជាំ LaMa, Smooth, ស្បែកស, កែទម្រង់មុខ 3D, ធ្មេញស, សក់ & តុបតែងមុខ)\n• រក្សា License ចាស់របស់អតិថិជនទាំងអស់ ១០០%",
+  "latest_version": "6.6.6 Pro",
+  "release_date": "12/12/2026",
+  "title": "RN Photography v6.6.6 Pro All-In-One Studio Edition",
+  "changelog": "• 🖨️ ថ្មី v6.6.6 Pro — ID Print Sheet & ព្រីនផ្ទាល់ដូច Photoshop៖ ជ្រើសម៉ាស៊ីនព្រីន + ⚙️ Print Settings, លាយទំហំ 4x6 / 3x4 / 2x3 / 5x5, បង្វិល 90° អូតូដូច Photoshop និងបន្ទាត់កាត់ជិតរូបច្បាស់សម្រាប់ផ្ទៃស\n• 🎯 Auto Align ក្បាលត្រង់អូតូ + ↕ បន្ថែមគែមលើក្បាល + ទំហំ Visa (2x3, 3.5x4.5, US 5x5)\n• 📁 Batch ID Studio៖ កែ ប្តូរផ្ទៃខាងក្រោយ & Crop ម្តងទាំង Folder + បង្កើតសន្លឹកព្រីន A4\n• 💾 Export Pro៖ PNG ផ្ទៃថ្លា (កាត់ AI អូតូ), WebP, PDF & កំណត់ទំហំ File (KB/MB) សម្រាប់ Portal Online\n• 📐 Free Transform / Perspective (Ctrl+T) + 🧥 Auto Fit កអាវ & បង្វិលអាវធំអូតូ\n• ជួសជុលប៊ូតុង B/A ប្រៀបធៀបត្រូវ Crop 100%, Undo/Redo Auto-Fit, AI Face Studio & Puppet Warp\n• បង្ហាញលេខ Version លើផ្ទាំងកម្មវិធី និងរក្សា License ចាស់របស់អតិថិជនទាំងអស់ ១០០%",
   "mandatory": false,
   "patch_url": "",
   "auto_patch_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/photo_maker.pyc",
   "presets_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/Gemini_Presets.zip",
   "skinfiner_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/SkinFiner.zip",
-  "setup_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/RN_Photography_v6.0.2_Pro_Update.exe"
+  "setup_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/RN_Photography_v6.6.6_Pro_Update.exe"
 }
