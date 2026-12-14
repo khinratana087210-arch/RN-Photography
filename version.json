@@ -1,12 +1,12 @@
 {
-  "latest_version": "6.7.0 Pro",
+  "latest_version": "6.7.1 Pro",
   "release_date": "14/12/2026",
-  "title": "RN Photography v6.7.0 Pro All-In-One Studio Edition",
-  "changelog": "• ⭐ ថ្មី v6.7.0 Pro — Print Preset Manager & ភ្ជាប់ Print Settings ២ ទិស (Canon / EPSON L18050 / HP)៖ រក្សាទុកម៉ាស៊ីនព្រីន + Driver, ប្រភេទក្រដាស Glossy/Matte/Plain, គុណភាព High/Standard/Fast (ភ្ជាប់ផ្ទាល់ Print Settings), គម្លាត Default 1.8mm / គែម 3.0mm, បន្ទាត់កាត់ស្អាតតាមជួរ និងរូប 1 ជា Default\n• 🖨️ ប៊ូតុងរៀបរូបព្រីនធំលេចធ្លោ + ផ្លូវកាត់ Ctrl+P ចូលភ្លាម, រៀបទំហំកាត់ 2x3 / 3x4 / 4x6 / 3.5x4.5 / 5x5 / Manual ជិតគ្នា\n• 👁️ ផ្លាក Before/After ខាងលើរូប (មិនទាន់កែ / កែរួច) + សង្កត់ Spacebar ប្រៀបធៀបភ្លាមៗ\n• 🚀 បើក Windows High Performance Mode អូតូ, Pre-Warm មុខងារ Background & Logo កម្មវិធីលើគ្រប់ផ្ទាំងទាំងអស់\n• 🎯 Auto Align ក្បាលត្រង់អូតូ + ↕ បន្ថែមគែមលើក្បាល + Batch ID Studio + Export Pro (PNG ថ្លា / WebP / PDF / KB Cap) + Free Transform (Ctrl+T)\n• បង្ហាញលេខ Version លើផ្ទាំងកម្មវិធី និងរក្សា License ចាស់របស់អតិថិជនទាំងអស់ ១០០%",
+  "title": "RN Photography v6.7.1 Pro All-In-One Studio Edition",
+  "changelog": "• 🛡️ ជួសជុល v6.7.1 Pro — លែងលោតផ្ទាំង UAC Windows Command Processor (Yes/No) ពេលបើកកម្មវិធី\n• ⭐ Print Preset Manager & ភ្ជាប់ Print Settings ២ ទិស (Canon / EPSON L18050 / HP)៖ រក្សាទុកម៉ាស៊ីនព្រីន + Driver, ប្រភេទក្រដាស Glossy/Matte/Plain, គុណភាព High/Standard/Fast (ភ្ជាប់ផ្ទាល់ Print Settings), គម្លាត Default 1.8mm / គែម 3.0mm, បន្ទាត់កាត់ស្អាតតាមជួរ និងរូប 1 ជា Default\n• 🖨️ ប៊ូតុងរៀបរូបព្រីនធំលេចធ្លោ + ផ្លូវកាត់ Ctrl+P ចូលភ្លាម, រៀបទំហំកាត់ 2x3 / 3x4 / 4x6 / 3.5x4.5 / 5x5 / Manual ជិតគ្នា\n• 👁️ ផ្លាក Before/After ខាងលើរូប (មិនទាន់កែ / កែរួច) + សង្កត់ Spacebar ប្រៀបធៀបភ្លាមៗ\n• 🚀 បើក Windows High Performance Mode អូតូ, Pre-Warm មុខងារ Background & Logo កម្មវិធីលើគ្រប់ផ្ទាំងទាំងអស់\n• 🎯 Auto Align ក្បាលត្រង់អូតូ + ↕ បន្ថែមគែមលើក្បាល + Batch ID Studio + Export Pro (PNG ថ្លា / WebP / PDF / KB Cap) + Free Transform (Ctrl+T)\n• បង្ហាញលេខ Version លើផ្ទាំងកម្មវិធី និងរក្សា License ចាស់របស់អតិថិជនទាំងអស់ ១០០%",
   "mandatory": false,
   "patch_url": "",
   "auto_patch_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/photo_maker.pyc",
   "presets_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/Gemini_Presets.zip",
   "skinfiner_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/SkinFiner.zip",
-  "setup_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/RN_Photography_v6.7.0_Pro_Update.exe"
+  "setup_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/RN_Photography_v6.7.1_Pro_Update.exe"
 }
