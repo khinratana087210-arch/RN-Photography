@@ -1,8 +1,8 @@
 {
-  "latest_version": "6.7.4 Pro",
-  "release_date": "18/12/2026",
-  "title": "RN Photography v6.7.4 Pro All-In-One Studio Edition",
-  "changelog": "• 🎨 ថ្មី v6.7.4 Pro — លាយផ្ទៃក្រោយ BG ស + BG ខៀវ + BG ក្រហម / ពណ៌ផ្សេង លើក្រដាសព្រីនតែ ១ សន្លឹកក្នុង Print Sheet Studio (១ ចុចបង្កើត BG ថ្មីភ្លាមៗ មិនបាច់ Save ចេញក្រៅ!)\n• 🎛️ កំណត់ចំនួនដាច់ដោយឡែកតាមពណ៌ BG ឬរូបភ្ញៀវផ្សេងគ្នា (ឧ. 🔵 BG ខៀវ 3x4×4 + ⬜ BG ស 3x4×4 លើសន្លឹក 4x6 តែ ១) & ចុចផ្ទាល់លើរូបក្នុង Preview ដើម្បីដូរពណ៌ BG រូបនោះភ្លាមៗ\n• ☁️ Cloud Device Telemetry & សុវត្ថិភាព License កម្រិតខ្ពស់ (100% ប្រើបានធម្មតាពេល Offline)\n• 📸 Support រូបភាពគ្រប់ប្រភេទ (.DNG, Camera RAW .CR2/.CR3/.NEF/.ARW/.RAF/.ORF/.RW2, iPhone .HEIC/.HEIF, .AVIF, .PSD, .JXL, .GIF, .WEBP, .TIFF)\n• 🛡️ ជួសជុលលែងលោតផ្ទាំង UAC ពេលបើកកម្មវិធី, Print Preset Manager ភ្ជាប់ Print Settings ២ ទិស, ផ្លាក Before/After + Spacebar & High Performance Mode",
+  "latest_version": "6.7.5 Pro",
+  "release_date": "19/12/2026",
+  "title": "RN Photography v6.7.5 Pro All-In-One Studio Edition",
+  "changelog": "• 📊 ថ្មី v6.7.5 Pro — បន្ថែមប្រព័ន្ធស្ថិតិប្រើប្រាស់មុខងារស្ងាត់ៗ (Offline-Safe Feature Usage Analytics) ដើម្បីកែលម្អមុខងារពេញនិយមឲ្យកាន់តែលឿន និងឆ្លាតវៃ\n• 🎨 លាយផ្ទៃក្រោយ BG ស + BG ខៀវ + BG ក្រហម / ពណ៌ផ្សេង លើក្រដាសព្រីនតែ ១ សន្លឹកក្នុង Print Sheet Studio (១ ចុចបង្កើត BG ថ្មីភ្លាមៗ + កំណត់ចំនួនដាច់ដោយឡែក + ចុចលើ Preview ដើម្បីដូរពណ៌)\n• ☁️ Cloud Device Telemetry & សុវត្ថិភាព License កម្រិតខ្ពស់ (100% ប្រើបានធម្មតាពេល Offline)\n• 📸 Support រូបភាពគ្រប់ប្រភេទ (.DNG, Camera RAW .CR2/.CR3/.NEF/.ARW/.RAF/.ORF/.RW2, iPhone .HEIC/.HEIF, .AVIF, .PSD, .JXL, .GIF, .WEBP, .TIFF)\n• 🛡️ Print Preset Manager ភ្ជាប់ Print Settings ២ ទិស, ផ្លាក Before/After + Spacebar & High Performance Mode",
   "mandatory": false,
   "patch_url": "",
   "auto_patch_url": "https://raw.githubusercontent.com/khinratana087210-arch/RN-Photography/main/photo_maker.pyc",
